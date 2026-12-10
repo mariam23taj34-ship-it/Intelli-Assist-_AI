@@ -1,0 +1,58 @@
+IntelliAssist AI – Smart Document AI Assistant
+
+Project Overview
+
+IntelliAssist AI is a Python-based application designed to make document interaction easier. It allows users to upload documents, generate summaries and ask questions based on the uploaded content.
+
+Features
+
+- Upload PDF, DOCX and TXT documents.
+- Extract text from uploaded documents.
+- Generate document summaries.
+- Ask questions about uploaded documents.
+- Retrieve relevant information using semantic search.
+- Display answers with source references.
+
+Technologies Used
+
+- Python
+- Streamlit
+- Sentence Transformers
+- FAISS
+- Ollama
+- Qwen 2.5:3B
+
+Project Structure
+
+- "app.py" – Main Streamlit application.
+- "document_processor.py" – Document text extraction and processing.
+- "embeddings.py" – Text embedding generation.
+- "code.py" – Supporting project code.
+- "requirements.txt" – Python dependencies.
+
+Installation and Setup
+
+1. Clone this repository.
+2. Open the project folder in VS Code.
+3. Create and activate a Python virtual environment.
+4. Install the required packages:
+
+pip install -r requirements.txt
+
+5. Install Ollama and download the required model:
+
+ollama pull qwen2.5:3b
+
+6. Run the application:
+
+streamlit run app.py
+
+Project Objective
+
+To develop an AI-powered document assistant that helps users access, understand and retrieve information from documents efficiently.
+
+Developed By
+
+Mariam Taj
+BCA – Artificial Intelligence and Data Science
+Amrita Vishwa Vidyapeetham, Mysuru Campus
